@@ -18,3 +18,8 @@
 0:0:0:0:0:0:0:1 - - [13/May/2026:10:06:08 +0000] "GET /assets/images/logo.webp HTTP/1.1" 200 53240 http-bio-8080-exec-3 1
 0:0:0:0:0:0:0:1 - - [13/May/2026:10:06:08 +0000] "GET /assets/images/anh1.webp HTTP/1.1" 200 148574 http-bio-8080-exec-8 3
 0:0:0:0:0:0:0:1 - - [13/May/2026:10:06:27 +0000] "GET /trang1.jsp?id=b1f7278c-ee9b-4928-8c64-b33dd36e101e&vscodeBrowserReqId=1778666787130 HTTP/1.1" 200 293 http-bio-8080-exec-5 22
+0:0:0:0:0:0:0:1 - - [13/May/2026:10:22:21 +0000] "GET /trang1.jsp?id=b1f7278c-ee9b-4928-8c64-b33dd36e101e&vscodeBrowserReqId=1778667740891 HTTP/1.1" 200 128 http-bio-8080-exec-7 28
+0:0:0:0:0:0:0:1 - - [13/May/2026:10:22:52 +0000] "GET /trang1.jsp?id=b1f7278c-ee9b-4928-8c64-b33dd36e101e&vscodeBrowserReqId=1778667772323 HTTP/1.1" 200 232 http-bio-8080-exec-7 27
+0:0:0:0:0:0:0:1 - - [13/May/2026:10:23:42 +0000] "GET /trang1.jsp?id=b1f7278c-ee9b-4928-8c64-b33dd36e101e&vscodeBrowserReqId=1778667822107 HTTP/1.1" 200 335 http-bio-8080-exec-3 20
+0:0:0:0:0:0:0:1 - - [13/May/2026:10:25:02 +0000] "GET /trang1.jsp?id=b1f7278c-ee9b-4928-8c64-b33dd36e101e&vscodeBrowserReqId=1778667901275 HTTP/1.1" 200 697 http-bio-8080-exec-9 38
+0:0:0:0:0:0:0:1 - - [13/May/2026:10:25:16 +0000] "GET /trang1.jsp?id=b1f7278c-ee9b-4928-8c64-b33dd36e101e&vscodeBrowserReqId=1778667916123 HTTP/1.1" 200 710 http-bio-8080-exec-1 22

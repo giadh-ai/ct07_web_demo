@@ -1,17 +1,22 @@
-<table>
-  <tr>
-    <th>Company</th>
-    <th>Contact</th>
-    <th>Country</th>
-  </tr>
-  <tr>
-    <td>Alfreds Futterkiste</td>
-    <td>Maria Anders</td>
-    <td>Germany</td>
-  </tr>
-  <tr>
-    <td>Centro comercial Moctezuma</td>
-    <td>Francisco Chang</td>
-    <td>Mexico</td>
-  </tr>
-</table>
+<div style="display: flex;">
+
+    <div id="div1" style="height: 100px;width: 100px;background-color: aqua;">11111</div>
+
+    <div id="div2" style="height: 100px;width: 100px;background-color: rgb(162, 226, 12);">11111</div>
+
+    <div id="div3" style="height: 100px;width: 100px;background-color: rgb(222, 10, 230);">3333</div>
+
+
+</div>
+
+
+<div style="display: flex; flex-direction: column;">
+
+    <div id="div1" style="height: 100px;width: 100px;background-color: rgb(15, 214, 214);">11111</div>
+
+    <div id="div2" style="height: 100px;width: 100px;background-color: rgb(162, 226, 12);">11111</div>
+
+    <div id="div3" style="height: 100px;width: 100px;background-color: rgb(222, 10, 230);">3333</div>
+
+
+</div>
